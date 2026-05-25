@@ -1,0 +1,9 @@
+[project]
+name = "streamlit-form"
+version = "0.1.0"
+description = "A simple app showing how to use a form"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit>=1.57.0",
+]
